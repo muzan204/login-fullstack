@@ -190,15 +190,7 @@ Você pode publicar no:
 
 ### Desenvolvedor Frontend Full Stack
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=muzan204&show_icons=true&theme=radical">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muzan204&layout=compact&theme=radical">
-
-<img src="https://github-profile-trophy.vercel.app/?username=muzan204&theme=radical">
-
-</div>
+<img src="https://github-readme-stats.vercel.app/api?username=muzan204&show_icons=true&theme=radical"> </div>
 
 ---
 
